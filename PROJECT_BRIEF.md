@@ -28,6 +28,6 @@ BBE Biomedical Engineering · BEE Renewable Energies · BEL Electronic Engineeri
 
 ## To do / ideas
 - DONE 2026-12-10 (awaiting first 2-phone test in class): Quiz mode on the teacher page (race.html). Everybody plays alone; definition + 4 words + countdown; correct answers ranked by arrival at the projector (1000 points for the first, then less); teacher presses NEXT. Phones reuse the existing pick-mode screen (group status 'q-...').
-- LATER: letting teachers/students upload their own vocab lists (CSV template, drag and drop, paste). A working version is saved on git branch `upload-later` (local to the device only). Open question: lists belong to a teacher's group, not a whole Studiengang. Semester 2 (Business English): students make their own lists anyway, so postponed.
+- LATER: letting teachers/students upload their own vocab lists (CSV template, drag and drop, paste). A working version is saved on git branch `upload-later`. Open question: lists belong to a teacher's group, not a whole Studiengang. Semester 2 (Business English): students make their own lists anyway, so postponed.
 - German translations for the words (the deck has an empty `german` column).
 - Week labels currently say "Week N"; the unit names (Product / Process Descriptions, Impact Analysis) are not shown in the app.
