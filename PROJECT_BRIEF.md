@@ -21,11 +21,13 @@ Columns: `english, german, definition, semester, week, programme`. `german` may 
 - 2026-09-02/03: Project created; student app, vocabulary deck, class race (projector + phone), Firestore read-cost reductions.
 - 2026-11-19: Repo tidied for Mac/PC use.
 - 2026-12-10: Sample deck replaced by the real vocabulary from the 12 "Technical English Readers 2026_7" PDFs (TE_WS26_*): 2,136 words, 12 programmes, semester 1. Each reader has 3 units with 3 topics each, and every topic has a "Useful vocabulary" list of 20 words (9 lists per reader). Mark: three weeks of vocabulary, numbered as the course weeks: **Week 3 = Product Descriptions, Week 4 = Process Descriptions, Week 5 = Impact Analysis** (Mark's course weeks) (about 60 words per programme per week). Terms and definitions are English only (the readers contain no German). 25 repeated entries (inside the source lists, or between the lists of one week) were kept once; Mark is fine with that as long as the word is still in each programme.
+- 2026-12-10: Fixed 'ti' ligature damage from the PDF import ('infec<ons' -> 'infections', about 25 words) and 5 broken 'ff' words. Added the quiz mode.
 
 ## Programme codes in the readers
 BBE Biomedical Engineering · BEE Renewable Energies · BEL Electronic Engineering · BHE Hydrogen Engineering · BIC Information and Communication Systems and Services · BIF Computer Science · BIW International Business and Engineering · BMB Mechanical Engineering · BMR Mechatronics and Robotics · BSE Sports Engineering and Ergonomics · BUB Sustainable Environmental and Bioprocess Engineering · BWI Business Informatics
 
 ## To do / ideas
-- New live game: Kahoot-style multiple choice (definition shown, 4 answers, timed, faster correct answers earn more points).
+- DONE 2026-12-10 (awaiting first 2-phone test in class): Quiz mode on the teacher page (race.html). Everybody plays alone; definition + 4 words + countdown; correct answers ranked by arrival at the projector (1000 points for the first, then less); teacher presses NEXT. Phones reuse the existing pick-mode screen (group status 'q-...').
+- LATER: letting teachers/students upload their own vocab lists (CSV template, drag and drop, paste). A working version is saved on git branch `upload-later` (local to the device only). Open question: lists belong to a teacher's group, not a whole Studiengang. Semester 2 (Business English): students make their own lists anyway, so postponed.
 - German translations for the words (the deck has an empty `german` column).
 - Week labels currently say "Week N"; the unit names (Product / Process Descriptions, Impact Analysis) are not shown in the app.

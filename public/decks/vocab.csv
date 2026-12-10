@@ -27,18 +27,18 @@ Valves,,Controls for directing fluid flow within the microchannels.,1,3,Biomedic
 Substrates,,"Materials like glass, silicon, or polymers used in the device's construction.",1,3,Biomedical Engineering
 Fluid handling,,Manipulation of small fluid volumes for testing.,1,3,Biomedical Engineering
 Microscale,,Scale of operations within microfluidic devices.,1,3,Biomedical Engineering
-Chemical reac<ons,,Processes involving the transformation of substances.,1,3,Biomedical Engineering
+Chemical reactions,,Processes involving the transformation of substances.,1,3,Biomedical Engineering
 Biological analyses,,Tests and studies of biological samples.,1,3,Biomedical Engineering
 Integrated sensors,,Built-in devices providing real-time data during analysis.,1,3,Biomedical Engineering
-Reac<on parameters,,Conditions such as temperature and pH monitored during experiments.,1,3,Biomedical Engineering
-Diagnos<c tes<ng,,Identification of diseases or conditions using the device.,1,3,Biomedical Engineering
+Reaction parameters,,Conditions such as temperature and pH monitored during experiments.,1,3,Biomedical Engineering
+Diagnostic testing,,Identification of diseases or conditions using the device.,1,3,Biomedical Engineering
 Drug discovery,,Process of finding new medications using the device.,1,3,Biomedical Engineering
 Environmental monitoring,,Tracking environmental conditions and changes.,1,3,Biomedical Engineering
-Experimental condi<ons,,Settings like reaction times and concentrations controlled during tests.,1,3,Biomedical Engineering
+Experimental conditions,,Settings like reaction times and concentrations controlled during tests.,1,3,Biomedical Engineering
 Reagents,,Chemical substances used in reactions.,1,3,Biomedical Engineering
 Biological samples,,Specimens such as cells or tissues analyzed in the device.,1,3,Biomedical Engineering
 Durability,,Ability of the device to withstand wear and tear.,1,3,Biomedical Engineering
-Portability,,Ease of transport and use of devices or systems in di ff erent locations.,1,3,Biomedical Engineering
+Portability,,Ease of transport and use of devices or systems in different locations.,1,3,Biomedical Engineering
 AI-powered medical imaging,,Technologies using AI to enhance diagnostic accuracy and efficiency in medical imaging.,1,3,Biomedical Engineering
 Radiology workflows,,Processes and procedures involved in imaging and diagnosing medical conditions.,1,3,Biomedical Engineering
 Federated learning,,Collaborative AI training method preserving patient privacy by not sharing raw data.,1,3,Biomedical Engineering
@@ -99,26 +99,26 @@ Genetic modification,,Alteration of an organism’s DNA sequence,1,4,Biomedical 
 Repair mechanisms,,Cellular processes that fix DNA damage,1,4,Biomedical Engineering
 Insertions,,Addition of nucleotides into a DNA sequence,1,4,Biomedical Engineering
 Deletions,,Removal of nucleotides from a DNA sequence,1,4,Biomedical Engineering
-3D bioprin*ng,,Technology for creating biological tissues and organs.,1,4,Biomedical Engineering
-Extrusion-based bioprin*ng,,Method using continuous streams of bioink to build tissues layer by layer.,1,4,Biomedical Engineering
+3D bioprinting,,Technology for creating biological tissues and organs.,1,4,Biomedical Engineering
+Extrusion-based bioprinting,,Method using continuous streams of bioink to build tissues layer by layer.,1,4,Biomedical Engineering
 Bioink,,"Mixture of cells, nutrients, and hydrogels used in bioprinting.",1,4,Biomedical Engineering
 Hydrogels,,Water-based gels that provide structural support in bioinks.,1,4,Biomedical Engineering
 Substrate,,Surface onto which bioink is deposited during printing.,1,4,Biomedical Engineering
 Cell viability,,Ability of cells to remain alive and functional.,1,4,Biomedical Engineering
 Structural integrity,,Maintenance of the shape and strength of printed tissues.,1,4,Biomedical Engineering
 High-viscosity materials,,Thick substances suitable for robust tissue creation.,1,4,Biomedical Engineering
-Inkjet-based bioprin*ng,,Drop-on-demand method ejecting bioink droplets onto a substrate.,1,4,Biomedical Engineering
+Inkjet-based bioprinting,,Drop-on-demand method ejecting bioink droplets onto a substrate.,1,4,Biomedical Engineering
 Thermal forces,,Heat-based mechanisms used to eject bioink droplets.,1,4,Biomedical Engineering
-Acous*c forces,,Sound wave-based mechanisms used to eject bioink droplets.,1,4,Biomedical Engineering
-High-resolu*on prin*ng,,Capability to produce detailed and precise structures.,1,4,Biomedical Engineering
+Acoustic forces,,Sound wave-based mechanisms used to eject bioink droplets.,1,4,Biomedical Engineering
+High-resolution printing,,Capability to produce detailed and precise structures.,1,4,Biomedical Engineering
 Liquid bioink,,Fluid form of bioink required for inkjet-based bioprinting.,1,4,Biomedical Engineering
-Laser-assisted bioprin*ng,,Method using laser pulses to transfer bioink droplets.,1,4,Biomedical Engineering
-Localized hea*ng,,Focused heat application to transfer bioink in laser bioprinting.,1,4,Biomedical Engineering
+Laser-assisted bioprinting,,Method using laser pulses to transfer bioink droplets.,1,4,Biomedical Engineering
+Localized heating,,Focused heat application to transfer bioink in laser bioprinting.,1,4,Biomedical Engineering
 Vascular networks,,Complex tissue structures involving blood vessel formation.,1,4,Biomedical Engineering
 Post-processing,,Steps taken after printing to stabilize and mature printed tissues.,1,4,Biomedical Engineering
 Cross-linking,,Process to enhance mechanical stability of hydrogel matrices.,1,4,Biomedical Engineering
-Incuba*on,,Conditioning printed tissues to promote cell growth and maturation.,1,4,Biomedical Engineering
-Cell prolifera*on,,Expansion and growth of cells within printed structures.,1,4,Biomedical Engineering
+Incubation,,Conditioning printed tissues to promote cell growth and maturation.,1,4,Biomedical Engineering
+Cell proliferation,,Expansion and growth of cells within printed structures.,1,4,Biomedical Engineering
 Large datasets,,"Vast amounts of biological, chemical, and clinical data used for analysis.",1,5,Biomedical Engineering
 Drug targets,,Specific molecules or pathways targeted by drugs for therapeutic effects.,1,5,Biomedical Engineering
 Molecule design,,Creating new chemical compounds for potential drug development.,1,5,Biomedical Engineering
@@ -139,26 +139,26 @@ Clinical data integration,,Combining patient data from various sources for analy
 Anomaly detection,,Identifying irregularities in data to improve accuracy.,1,5,Biomedical Engineering
 Algorithm training,,Process of teaching algorithms to improve their performance using data.,1,5,Biomedical Engineering
 Machine learning,,A type of AI that enables systems to learn and improve from experience.,1,5,Biomedical Engineering
-An<microbial resistance (AMR),,The phenomenon where microorganisms develop resistance to antimicrobial drugs.,1,5,Biomedical Engineering
+Antimicrobial resistance (AMR),,The phenomenon where microorganisms develop resistance to antimicrobial drugs.,1,5,Biomedical Engineering
 Public health,,The health and wellbeing of the general population.,1,5,Biomedical Engineering
 Economic burden,,Financial strain on economies due to increased costs.,1,5,Biomedical Engineering
 Prolonged hospital stays,,Extended duration of patient hospitalization due to complications.,1,5,Biomedical Engineering
-Agricultural produc<vity,,The e ff iciency and yield of crop and livestock production.,1,5,Biomedical Engineering
-Interna<onal trade,,The exchange of goods and services between countries.,1,5,Biomedical Engineering
-Clean water and sanita<on,,Access to safe drinking water and adequate sanitation facilities.,1,5,Biomedical Engineering
+Agricultural productivity,,The efficiency and yield of crop and livestock production.,1,5,Biomedical Engineering
+International trade,,The exchange of goods and services between countries.,1,5,Biomedical Engineering
+Clean water and sanitation,,Access to safe drinking water and adequate sanitation facilities.,1,5,Biomedical Engineering
 Surgical procedures,,Medical operations involving incisions to treat conditions or injuries.,1,5,Biomedical Engineering
-Livestock produc<vity,,The e ff iciency of animal farming and production.,1,5,Biomedical Engineering
+Livestock productivity,,The efficiency of animal farming and production.,1,5,Biomedical Engineering
 Healthcare systems,,Organizations and institutions providing health services.,1,5,Biomedical Engineering
-Common infec<ons,,Widespread and frequently occurring infectious diseases.,1,5,Biomedical Engineering
+Common infections,,Widespread and frequently occurring infectious diseases.,1,5,Biomedical Engineering
 Healthcare infrastructure,,Facilities and resources needed to deliver healthcare services.,1,5,Biomedical Engineering
 Human rights to health,,The right to attain the highest standard of physical and mental health.,1,5,Biomedical Engineering
-AMR regula<ons,,Laws and guidelines to control antimicrobial resistance.,1,5,Biomedical Engineering
-Labor produc<vity,,The output of work per unit of labor.,1,5,Biomedical Engineering
+AMR regulations,,Laws and guidelines to control antimicrobial resistance.,1,5,Biomedical Engineering
+Labor productivity,,The output of work per unit of labor.,1,5,Biomedical Engineering
 Public health surveillance,,Monitoring of health data to prevent and control diseases.,1,5,Biomedical Engineering
-Poli<cal instability,,The likelihood of government collapse or conflict.,1,5,Biomedical Engineering
-Pharmaceu<cal industries,,Companies involved in developing and producing medications.,1,5,Biomedical Engineering
-Efficacy of an<bio<cs,,The e ff ectiveness of antibiotic drugs in treating infections.,1,5,Biomedical Engineering
-Global coopera<on,,Collaboration between countries to address global issues.,1,5,Biomedical Engineering
+Political instability,,The likelihood of government collapse or conflict.,1,5,Biomedical Engineering
+Pharmaceutical industries,,Companies involved in developing and producing medications.,1,5,Biomedical Engineering
+Efficacy of antibiotics,,The effectiveness of antibiotic drugs in treating infections.,1,5,Biomedical Engineering
+Global cooperation,,Collaboration between countries to address global issues.,1,5,Biomedical Engineering
 Robotic exoskeleton,,Wearable device that enhances mobility through powered mechanical support.,1,5,Biomedical Engineering
 Rehabilitation,,Therapeutic process for recovery of skills after injury or illness.,1,5,Biomedical Engineering
 Spinal Cord Injury (SCI),,Damage to the spinal cord affecting movement and sensation.,1,5,Biomedical Engineering
@@ -2073,7 +2073,7 @@ Acetonitrile,,A polar organic solvent commonly used in chemical separations and 
 Phase separation,,"The formation of two distinct layers from a mixture, each with different compositions.",1,4,Sustainable Environmental and Bioprocess Engineering
 Dispersive SPE,,A cleanup technique in which sorbent particles are mixed directly with a liquid extract to remove contaminants.,1,4,Sustainable Environmental and Bioprocess Engineering
 Graphitised carbon black,,A form of carbon sorbent with a high surface area used to remove pigments and other interferences.,1,4,Sustainable Environmental and Bioprocess Engineering
-High-throughput testing,,Analytical processes designed to handle and process a large number of samples e ff iciently.,1,4,Sustainable Environmental and Bioprocess Engineering
+High-throughput testing,,Analytical processes designed to handle and process a large number of samples efficiently.,1,4,Sustainable Environmental and Bioprocess Engineering
 Salt-assisted dispersion,,The use of salts to promote separation of liquid phases by altering solubility and reducing water content.,1,4,Sustainable Environmental and Bioprocess Engineering
 Life Cycle Assessment,,A method for evaluating the environmental effects of a product or process from start to end.,1,5,Sustainable Environmental and Bioprocess Engineering
 Bio-based technologies,,Industrial solutions that use biological materials instead of fossil resources.,1,5,Sustainable Environmental and Bioprocess Engineering
