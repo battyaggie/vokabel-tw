@@ -20,7 +20,7 @@ Columns: `english, german, definition, semester, week, programme`. `german` may 
 ## History
 - 2026-09-02/03: Project created; student app, vocabulary deck, class race (projector + phone), Firestore read-cost reductions.
 - 2026-11-19: Repo tidied for Mac/PC use.
-- 2026-12-10: Sample deck replaced by the real vocabulary from the 12 "Technical English Readers 2026_7" PDFs (TE_WS26_*): 2,148 words, 12 programmes, semester 1. Each reader has 9 "Useful vocabulary" lists (one per topic) of 20 words; list number = "week" (Week 1–9). Terms and definitions are English only (the readers contain no German). 13 repeated entries inside the source lists (Business Informatics week 1, Computer Science week 5) were kept once.
+- 2026-12-10: Sample deck replaced by the real vocabulary from the 12 "Technical English Readers 2026_7" PDFs (TE_WS26_*): 2,136 words, 12 programmes, semester 1. Each reader has 3 units with 3 topics each, and every topic has a "Useful vocabulary" list of 20 words (9 lists per reader). Mark: three weeks of vocabulary, numbered as the course weeks: **Week 3 = Product Descriptions, Week 4 = Process Descriptions, Week 5 = Impact Analysis** (Mark's course weeks) (about 60 words per programme per week). Terms and definitions are English only (the readers contain no German). 25 repeated entries (inside the source lists, or between the lists of one week) were kept once; Mark is fine with that as long as the word is still in each programme.
 
 ## Programme codes in the readers
 BBE Biomedical Engineering · BEE Renewable Energies · BEL Electronic Engineering · BHE Hydrogen Engineering · BIC Information and Communication Systems and Services · BIF Computer Science · BIW International Business and Engineering · BMB Mechanical Engineering · BMR Mechatronics and Robotics · BSE Sports Engineering and Ergonomics · BUB Sustainable Environmental and Bioprocess Engineering · BWI Business Informatics
@@ -28,4 +28,4 @@ BBE Biomedical Engineering · BEE Renewable Energies · BEL Electronic Engineeri
 ## To do / ideas
 - New live game: Kahoot-style multiple choice (definition shown, 4 answers, timed, faster correct answers earn more points).
 - German translations for the words (the deck has an empty `german` column).
-- Week labels currently say "Week N"; topic names (e.g. "3D printing") are not shown in the app.
+- Week labels currently say "Week N"; the unit names (Product / Process Descriptions, Impact Analysis) are not shown in the app.
